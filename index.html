@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Practice</title>
+        <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+        <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+        </head>
+        <style>
+
+            .container1 {
+                text-align: center;
+                margin: 40px auto 0 auto;
+                max-width: 500px;
+                background: #d1a6a6;
+                border-radius: 16px;
+                box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+                padding: 36px 28px 24px 28px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            body{
+                font-family: Arial, sans-serif;
+                background-color: #edb2b2;
+                margin: 0;
+                padding: 20px;
+            }
+        </style>
+
+        <body>
+            <div class="container1">       
+                <h1> Intramurals Team Checker</h1>
+
+                <label for="registration">Are you done with the online registration?</label>
+                <select id="reg" name="reg">
+                    <option value="regyes">Yes</option>
+                    <option value="regno">No</option>
+                </select>
+
+                <label for="medical">Do you have to be the medical clearance from the clinic?</label>
+                <select id="med" name="med">
+                    <option value="medyes">Yes</option>
+                    <option value="medno">No</option>
+                </select>
+
+                <label for="gradeandsection">What's your Grade & Section?</label>
+                <select id="grade_level" name="grade_level">
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+                <select id="section" name="section">
+                    <option value="emerald">Emerald</option>
+                    <option value="ruby">Ruby</option>
+                    <option value="sapphire">Sapphire</option>
+                    <option value="topaz">Topaz</option>
+                </select>
+
+                <button py-click="intrams_checker">Sign Up</button><br><br>
+                <div id="result"></div>
+
+            <py-script src="main.py"></py-script>
+        </body>
+        </html>
